@@ -1,0 +1,41 @@
+body{
+    text-align: center;
+    background-color: rgba(73, 75, 77, 0.536);
+}
+
+#container{
+    display: flex;
+    justify-content: center;
+}
+
+.box{
+    height:200px;
+    width:200px;
+    border : 10px solid black;
+    border-radius: 20%;
+    margin: 1.5rem;
+}
+
+.green{
+    background-color: rgb(21, 223, 155);
+}
+
+.blue{
+    background-color: rgba(80, 97, 245, 0.771);
+}
+
+.red{
+    background-color: rgba(206, 93, 11, 0.673);
+}
+
+.purple{
+    background-color: rgba(137, 19, 200, 0.629);
+}
+
+.gameFlash{
+    background-color: rgb(255, 255, 255);
+}
+
+.userFlash{
+    background-color: rgb(19, 95, 8);
+}
